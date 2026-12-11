@@ -42,8 +42,6 @@ public class Product
         foreach (int d in Dependencies) {
             Console.Write(d + " ");
         }
-
-            Console.WriteLine(" ");
     }
 
     public void PrintStatus()
@@ -82,9 +80,10 @@ public class Product
         
             Console.WriteLine("Name: " + Name);
             Console.WriteLine("Id: " + Id);
-            Console.WriteLine("Dependencies:");
+            Console.Write("Dependencies: ");
             PrintDependencies();
-            Console.WriteLine("Status: ");
+            Console.WriteLine(" ");
+            Console.Write("Status: ");
             PrintStatus();
             Console.WriteLine(" ");
             Console.WriteLine("Revision: " + Revision);

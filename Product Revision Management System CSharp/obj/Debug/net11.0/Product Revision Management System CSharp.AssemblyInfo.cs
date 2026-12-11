@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Product Revision Management System CSharp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ae131db21f2bd75a003a6c44336ce94944fbb33")]
 [assembly: System.Reflection.AssemblyProductAttribute("Product Revision Management System CSharp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Product Revision Management System CSharp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
