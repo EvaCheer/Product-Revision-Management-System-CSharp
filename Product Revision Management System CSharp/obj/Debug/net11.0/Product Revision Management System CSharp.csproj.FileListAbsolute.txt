@@ -1,0 +1,16 @@
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp.deps.json
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp.runtimeconfig.json
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp.runtimeconfig.dev.json
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp.dll
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/bin/Debug/net11.0/Product Revision Management System CSharp.pdb
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.AssemblyInfoInputs.cache
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.AssemblyInfo.cs
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.csproj.CoreCompileInputs.cache
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.dll
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/refint/Product Revision Management System CSharp.dll
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.pdb
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product Revision Management System CSharp.genruntimeconfig.cache
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/ref/Product Revision Management System CSharp.dll
+/Users/vetrogon/Code/C#/Product Revision Management System Public Csharp/Product Revision Management System CSharp/obj/Debug/net11.0/Product .595DBCFD.Up2Date
