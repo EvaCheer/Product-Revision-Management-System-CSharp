@@ -42,10 +42,19 @@ public class ProductManager
 
     public bool ChangeStatus(int id, Status s)
     {
-        var target = FindOrReport(id); 
+        var target = FindOrReport(id);
         if (target is null) return false;
 
         target.Status = s;
+        return true;
+    }
+
+    public bool ChangeRevision(int id, string revision)
+    {
+        var target = FindOrReport(id);
+        if (target is null) return false;
+        
+        target.Revision = revision;
         return true;
     }
 
